@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zooble</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <center>
@@ -12,5 +13,40 @@
         </div>
     </center>
 
+        <main class="card">
+    <span class="badge">QUIZ MODE</span>
+    <h1>Enter Player Details</h1>
+    <p class="subtitle">Tell us who’s playing before the clock starts.</p>
+
+    <form class="player-form" id="playerForm">
+      <div class="field">
+        <label for="playerName">Name</label>
+        <input
+          type="text"
+          id="playerName"
+          name="playerName"
+          placeholder="Your name or nickname"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="playerAge">Age</label>
+        <input
+          type="number"
+          id="playerAge"
+          name="playerAge"
+          placeholder="e.g. 18"
+          min="1"
+          max="120"
+          required
+        />
+      </div>
+
+      <button type="submit" class="start-btn">Start</button>
+    </form>
+  </main>
+
+    <script src="js/app.js"></script>
 </body>
 </html>
