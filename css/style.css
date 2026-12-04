@@ -183,8 +183,8 @@ input:focus {
 /*CATEGORY BUTTONS*/
 
 .category-btn {
-  width: min(80vw, 290px);
-  min-height: 120px;
+  width: min(80vw, 350px);
+  min-height: 150px;
   padding: 12px 18px;
   font-size: 1.22rem;
   font-weight: 800;
@@ -214,4 +214,44 @@ input:focus {
 .category-btn:active {
   transform: translate(3px, 3px);
   box-shadow: 1px 1px 0px var(--ink);
+}
+
+.category-btn.has-video {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+
+.category-btn-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.category-btn-label {
+  position: relative;
+  z-index: 1;
+  padding: 6px 12px;
+  color: #150d0d;
+  border-radius: 6px;
+}
+
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover; /* Crops video cleanly to fill screen without stretching */
+  z-index: -1;       /* Sends video behind foreground elements */
+  pointer-events: none; /* Prevents accidental clicks/pauses on mobile */
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  color: white;
 }

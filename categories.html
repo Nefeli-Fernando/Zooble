@@ -7,11 +7,33 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="video-container">
+    <video autoplay muted loop playsinline poster="fallback.jpg" class="bg-video">
+    <source src="background.webm" type="video/webm">
+    <source src="background.mp4" type="video/mp4">
+  </video>
     <main class="category-buttons">
-        <button type = button class="category-btn">Animals</button>
-        <button type = button class="category-btn">Space</button>
-        <button type = button class="category-btn">Anime</button>
+
+        <button type="button" class="category-btn has-video">
+            <video class="category-btn-video" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
+                <source src="Assets/Videos/Animal.mp4" type="video/mp4">
+            </video>
+            <span class="category-btn-label">Animals</span>
+        </button>
+
+        <button type = "button" class="category-btn has-video">
+            <video class="category-btn-video" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
+                <source src="Assets/Videos/Space.mp4" type="video/mp4">
+                </video>
+            <span class="category-btn-label">Space</span>
+
+        <button type = "button" class="category-btn has-video">
+            <video class="category-btn-video" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
+                <source src="Assets/Videos/Anime.mp4" type="video/mp4">
+                </video>
+            <span class="category-btn-label">Anime</span>
     </main>
+    </div>
 
 
 
