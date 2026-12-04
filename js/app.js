@@ -1,16 +1,27 @@
-document.getElementById('playerForm').addEventListener('submit', function(e) {
-    e.preventDefault();
-    const name = document.getElementById('playerName').value;
-    const readyBtn = document.getElementById('readyBtn');
-    readyBtn.querySelector('#readyMessage').textContent = `Ready ${name}?! Time for the QUIZ to begin!`;
-    readyBtn.showModal();
-});
+const readyDialog = document.getElementById('readyBtn');
 
-document.querySelector('.ready-alert-close').addEventListener('click', function() {
-    document.getElementById('readyBtn').close();
-    window.location.href = 'categories.html'; 
-});
+if (readyDialog) {
+    document.querySelector('form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('playerName').value;
+        readyDialog.querySelector('#readyMessage').textContent =
+            `Ready ${name}?! Time for the QUIZ to begin!`;
+        readyDialog.showModal();
+    });
 
+    document.querySelector('.ready-alert-close').addEventListener('click', function() {
+        readyDialog.close();
+        window.location.href = 'categories.html';
+    });
+}
+
+const backButton = document.getElementById('category-back');
+
+if (backButton) {
+    backButton.addEventListener('click', function() {
+        window.location.href = 'index.html';
+    });
+}
 /*function validateName(name){
     const name = name.trim();
     if(name.trim == ""){
