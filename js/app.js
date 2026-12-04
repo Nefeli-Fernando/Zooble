@@ -8,6 +8,7 @@ document.getElementById('playerForm').addEventListener('submit', function(e) {
 
 document.querySelector('.ready-alert-close').addEventListener('click', function() {
     document.getElementById('readyBtn').close();
+    window.location.href = 'categories.html'; 
 });
 
 /*function validateName(name){
