@@ -1,0 +1,28 @@
+.question {
+  width: min(80vw, 350px);
+  min-height: 150px;
+  padding: 12px 18px;
+  font-size: 1.22rem;
+  font-weight: 800;
+  font-family: inherit;
+  color: var(--ink);
+  background: rgb(216, 136, 243);
+  border: var(--border);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0px var(--ink);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+
+.question-buttons{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.question-btn:hover {
+  background: rgb(225, 63, 225);
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px var(--ink);
+}
